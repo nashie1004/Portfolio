@@ -4,14 +4,14 @@ export default function Biography() {
   const startDate = moment("7/10/2023", "M/D/YYYY");
   const today = moment();
 
-  const yrs = today.diff(startDate, 'years');
+  const yrs = today.diff(startDate, 'years', true);
 
   return (
     <>
       <h1>Hi.</h1>
       <h2>About me</h2>
-      <p>I'm a self-taught developer living in the Philippines specializing in C#/.NET, JS and SQL with {yrs} YOE. I'm currently working for 
-        <a href="https://www.linkedin.com/company/tribal"> Tribal Group</a> as a Junior Developer.</p>
+      <p>I'm a self-taught developer living in the Philippines specializing in C#/.NET, JS and SQL with around {yrs.toFixed(2)} YOE. I'm currently working for 
+        <a href="https://www.linkedin.com/company/tribal"> Tribal Group</a> as a developer.</p>
       <p>
         You can contact me on my 
         <a href="https://www.linkedin.com/in/nash-andrew-ocenar-447b63253/"> LinkedIn </a>
@@ -35,9 +35,9 @@ export default function Biography() {
       <b>3. July 2024</b>
       <p>I reached 1 year of work experience at <a href="https://www.linkedin.com/company/algar-information-systems-inc-"> ALGAR</a>.</p>
       <b>4. July 2025</b>
-      <p>After nearly 2 years, I switched and started working at <a href="https://www.linkedin.com/company/tribal">Tribal Group</a> as a Junior Developer.</p>
+      <p>After nearly 2 years, I switched and started working at <a href="https://www.linkedin.com/company/tribal">Tribal Group</a> as a developer mostly with the same stack.</p>
       <b>5. Now ({moment().format("MMMM YYYY")})</b>
-      <p>I'm improving my C# and cloud skills.</p>
+      <p>I'm in the process of improving my programming and cloud skills.</p>
 
       <h2>Skills</h2>
       <ul>
